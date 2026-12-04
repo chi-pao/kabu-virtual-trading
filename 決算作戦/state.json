@@ -205,10 +205,6 @@
   "2026-12-04 デイトレ候補 全保連(5845) 今期の利益予想を+11%引き上げ（40.0億→44.5億円） → 翌朝の上げ幅が0〜5%なら寄りで買い、大引けで売る"
  ],
  "seen": {
-  "20261124": [
-   "https://www.release.tdnet.info/inbs/081220261124585097.zip",
-   "https://www.release.tdnet.info/inbs/091220261120584474.zip"
-  ],
   "20261125": [
    "https://www.release.tdnet.info/inbs/081220261125585756.zip"
   ],
@@ -260,20 +256,13 @@
    "https://www.release.tdnet.info/inbs/081220261204591991.zip",
    "https://www.release.tdnet.info/inbs/091220261202590707.zip",
    "https://www.release.tdnet.info/inbs/091220261203591500.zip",
-   "https://www.release.tdnet.info/inbs/091220261203591531.zip"
-  ]
+   "https://www.release.tdnet.info/inbs/091220261203591531.zip",
+   "https://www.release.tdnet.info/inbs/091220261204592063.zip"
+  ],
+  "20261205": []
  },
  "last_day": "2026-12-04",
  "day_pending": [
-  {
-   "kind": "予想引き上げ",
-   "val": 0.12962962962962954,
-   "why": "今期の利益予想を+13%引き上げ（21.6億→24.4億円）",
-   "code": "296A",
-   "name": "令和アカウンティング・ホールディングス",
-   "disc": "2026-11-24",
-   "time": "11:30"
-  },
   {
    "kind": "予想引き上げ",
    "val": 0.13157894736842102,
