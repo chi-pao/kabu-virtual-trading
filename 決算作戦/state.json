@@ -12,18 +12,18 @@
   "start": "2026-11-13",
   "use_rev": false
  },
- "cash": 475152.4,
+ "cash": 372046.60000000003,
  "positions": {
   "3409": {
    "name": "北紡",
    "shares": 1300,
    "buy": 90.18,
    "entry_date": "2026-11-16",
-   "days": 17,
+   "days": 19,
    "hold": 20,
    "kind": "進み具合",
    "why": "第2四半期で今期予想の111%を達成（普通は50%）",
-   "last": 71.0,
+   "last": 70.0,
    "account": "NISA"
   },
   "3963": {
@@ -31,11 +31,11 @@
    "shares": 400,
    "buy": 257.514,
    "entry_date": "2026-11-16",
-   "days": 17,
+   "days": 19,
    "hold": 20,
    "kind": "進み具合",
    "why": "第2四半期で今期予想の97%を達成（普通は50%）",
-   "last": 297.0,
+   "last": 295.0,
    "account": "NISA"
   },
   "4052": {
@@ -43,11 +43,11 @@
    "shares": 100,
    "buy": 749.496,
    "entry_date": "2026-11-16",
-   "days": 17,
+   "days": 19,
    "hold": 20,
    "kind": "進み具合",
    "why": "第1四半期で今期予想の52%を達成（普通は25%）",
-   "last": 555.0,
+   "last": 536.0,
    "account": "NISA"
   },
   "3936": {
@@ -55,11 +55,11 @@
    "shares": 1000,
    "buy": 118.236,
    "entry_date": "2026-11-16",
-   "days": 17,
+   "days": 19,
    "hold": 20,
    "kind": "進み具合",
    "why": "第2四半期で今期予想の76%を達成（普通は50%）",
-   "last": 111.0,
+   "last": 108.0,
    "account": "NISA"
   },
   "6167": {
@@ -67,36 +67,27 @@
    "shares": 100,
    "buy": 1114.224,
    "entry_date": "2026-11-16",
-   "days": 17,
+   "days": 19,
    "hold": 20,
    "kind": "進み具合",
    "why": "第2四半期で今期予想の75%を達成（普通は50%）",
-   "last": 1153.0,
+   "last": 1140.0,
+   "account": "NISA"
+  },
+  "7777": {
+   "name": "スリー・ディー・マトリックス",
+   "shares": 300,
+   "buy": 343.686,
+   "entry_date": "2026-12-11",
+   "days": 1,
+   "hold": 20,
+   "kind": "進み具合",
+   "why": "第2四半期で今期予想の74%を達成（普通は50%）",
+   "last": 346.0,
    "account": "NISA"
   }
  },
- "pending": [
-  {
-   "kind": "進み具合",
-   "val": 0.24455205811138014,
-   "hold": 20,
-   "why": "第2四半期で今期予想の74%を達成（普通は50%）",
-   "code": "7777",
-   "name": "スリー・ディー・マトリックス",
-   "disc": "2026-12-10",
-   "time": "16:00"
-  },
-  {
-   "kind": "進み具合",
-   "val": 0.258,
-   "hold": 20,
-   "why": "第1四半期で今期予想の51%を達成（普通は25%）",
-   "code": "6535",
-   "name": "アイモバイル",
-   "disc": "2026-12-10",
-   "time": "12:00"
-  }
- ],
+ "pending": [],
  "trades": [],
  "equity": [
   [
@@ -170,6 +161,14 @@
   [
    "2026-12-09",
    968052
+  ],
+  [
+   "2026-12-10",
+   970452
+  ],
+  [
+   "2026-12-11",
+   960447
   ]
  ],
  "log": [
@@ -238,19 +237,11 @@
   "2026-12-04 デイトレ候補 全保連(5845) 今期の利益予想を+11%引き上げ（40.0億→44.5億円） → 翌朝の上げ幅が0〜5%なら寄りで買い、大引けで売る",
   "2026-12-08 デイトレ候補 クミアイ化学工業(4996) 今期の利益予想を+19%引き上げ（27.0億→32.0億円） → 翌朝の上げ幅が0〜5%なら寄りで買い、大引けで売る",
   "2026-12-10 合図 スリー・ディー・マトリックス(7777) 第2四半期で今期予想の74%を達成（普通は50%） → 翌朝、上げて始まれば買う（20日持つ）",
-  "2026-12-10 合図 アイモバイル(6535) 第1四半期で今期予想の51%を達成（普通は25%） → 翌朝、上げて始まれば買う（20日持つ）"
+  "2026-12-10 合図 アイモバイル(6535) 第1四半期で今期予想の51%を達成（普通は25%） → 翌朝、上げて始まれば買う（20日持つ）",
+  "2026-12-11 見送り アイモバイル: 朝、上げて始まらなかった（490円 / 前日493円）",
+  "2026-12-11 買い スリー・ディー・マトリックス(7777) 300株 @344円 [NISA]  20日後に売る [第2四半期で今期予想の74%を達成（普通は50%）]"
  ],
  "seen": {
-  "20261201": [
-   "https://www.release.tdnet.info/inbs/081220261130589185.zip",
-   "https://www.release.tdnet.info/inbs/091220261130588968.zip",
-   "https://www.release.tdnet.info/inbs/091220261130589262.zip",
-   "https://www.release.tdnet.info/inbs/091220261130589263.zip",
-   "https://www.release.tdnet.info/inbs/091220261201589455.zip",
-   "https://www.release.tdnet.info/inbs/091220261201589666.zip",
-   "https://www.release.tdnet.info/inbs/091220261201589867.zip",
-   "https://www.release.tdnet.info/inbs/091220261201590030.zip"
-  ],
   "20261202": [
    "https://www.release.tdnet.info/inbs/091220261201589940.zip",
    "https://www.release.tdnet.info/inbs/091220261202590649.zip"
@@ -297,6 +288,7 @@
    "https://www.release.tdnet.info/inbs/081220261209593798.zip"
   ],
   "20261210": [
+   "https://www.release.tdnet.info/inbs/081220261126586774.zip",
    "https://www.release.tdnet.info/inbs/081220261204592207.zip",
    "https://www.release.tdnet.info/inbs/081220261207592571.zip",
    "https://www.release.tdnet.info/inbs/081220261209593598.zip",
@@ -326,28 +318,39 @@
    "https://www.release.tdnet.info/inbs/091220261210594368.zip",
    "https://www.release.tdnet.info/inbs/091220261210594410.zip"
   ],
-  "20261211": []
+  "20261211": [
+   "https://www.release.tdnet.info/inbs/081220261210594323.zip",
+   "https://www.release.tdnet.info/inbs/081220261210594395.zip",
+   "https://www.release.tdnet.info/inbs/081220261210594453.zip",
+   "https://www.release.tdnet.info/inbs/081220261210594538.zip",
+   "https://www.release.tdnet.info/inbs/081220261210594554.zip",
+   "https://www.release.tdnet.info/inbs/081220261210594745.zip",
+   "https://www.release.tdnet.info/inbs/081220261210594812.zip",
+   "https://www.release.tdnet.info/inbs/081220261210594884.zip",
+   "https://www.release.tdnet.info/inbs/081220261211594903.zip",
+   "https://www.release.tdnet.info/inbs/081220261211594974.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595012.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595017.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595032.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595072.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595097.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595102.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595125.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595135.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595172.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595190.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595195.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595247.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595349.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595478.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595484.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595486.zip",
+   "https://www.release.tdnet.info/inbs/091220261211595071.zip"
+  ],
+  "20261212": []
  },
- "last_day": "2026-12-09",
+ "last_day": "2026-12-11",
  "day_pending": [
-  {
-   "kind": "予想引き上げ",
-   "val": 1.670103092783505,
-   "why": "今期の利益予想を+167%引き上げ（1.9億→5.2億円）",
-   "code": "7360",
-   "name": "オンデック",
-   "disc": "2026-12-01",
-   "time": "17:00"
-  },
-  {
-   "kind": "予想引き上げ",
-   "val": 0.10000000000000009,
-   "why": "今期の利益予想を+10%引き上げ（200.0億→220.0億円）",
-   "code": "2593",
-   "name": "伊藤園",
-   "disc": "2026-12-01",
-   "time": "15:30"
-  },
   {
    "kind": "予想引き上げ",
    "val": 0.11250000000000004,
@@ -368,6 +371,6 @@
   }
  ],
  "nisa_used": {
-  "2026": 524847.6
+  "2026": 627953.3999999999
  }
 }
