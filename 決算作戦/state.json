@@ -12,83 +12,115 @@
   "start": "2026-11-13",
   "use_rev": false
  },
- "cash": 372046.60000000003,
+ "cash": 856376.0,
  "positions": {
-  "3409": {
-   "name": "北紡",
-   "shares": 1300,
-   "buy": 90.18,
-   "entry_date": "2026-11-16",
-   "days": 19,
-   "hold": 20,
-   "kind": "進み具合",
-   "why": "第2四半期で今期予想の111%を達成（普通は50%）",
-   "last": 70.0,
-   "account": "NISA"
-  },
-  "3963": {
-   "name": "シンクロ・フード",
-   "shares": 400,
-   "buy": 257.514,
-   "entry_date": "2026-11-16",
-   "days": 19,
-   "hold": 20,
-   "kind": "進み具合",
-   "why": "第2四半期で今期予想の97%を達成（普通は50%）",
-   "last": 295.0,
-   "account": "NISA"
-  },
-  "4052": {
-   "name": "フィーチャ",
-   "shares": 100,
-   "buy": 749.496,
-   "entry_date": "2026-11-16",
-   "days": 19,
-   "hold": 20,
-   "kind": "進み具合",
-   "why": "第1四半期で今期予想の52%を達成（普通は25%）",
-   "last": 536.0,
-   "account": "NISA"
-  },
-  "3936": {
-   "name": "グローバルウェイ",
-   "shares": 1000,
-   "buy": 118.236,
-   "entry_date": "2026-11-16",
-   "days": 19,
-   "hold": 20,
-   "kind": "進み具合",
-   "why": "第2四半期で今期予想の76%を達成（普通は50%）",
-   "last": 108.0,
-   "account": "NISA"
-  },
-  "6167": {
-   "name": "冨士ダイス",
-   "shares": 100,
-   "buy": 1114.224,
-   "entry_date": "2026-11-16",
-   "days": 19,
-   "hold": 20,
-   "kind": "進み具合",
-   "why": "第2四半期で今期予想の75%を達成（普通は50%）",
-   "last": 1140.0,
-   "account": "NISA"
-  },
   "7777": {
    "name": "スリー・ディー・マトリックス",
    "shares": 300,
    "buy": 343.686,
    "entry_date": "2026-12-11",
-   "days": 1,
+   "days": 2,
    "hold": 20,
    "kind": "進み具合",
    "why": "第2四半期で今期予想の74%を達成（普通は50%）",
-   "last": 346.0,
+   "last": 383.0,
    "account": "NISA"
   }
  },
- "pending": [],
- "trades": [],
+ "pending": [
+  {
+   "kind": "進み具合",
+   "val": 0.25375000000000003,
+   "hold": 20,
+   "why": "第2四半期で今期予想の75%を達成（普通は50%）",
+   "code": "7095",
+   "name": "Macbee Planet",
+   "disc": "2026-12-14",
+   "time": "17:00"
+  },
+  {
+   "kind": "進み具合",
+   "val": 0.7125,
+   "hold": 20,
+   "why": "第1四半期で今期予想の96%を達成（普通は25%）",
+   "code": "3441",
+   "name": "山王",
+   "disc": "2026-12-14",
+   "time": "16:00"
+  }
+ ],
+ "trades": [
+  {
+   "code": "3409",
+   "name": "北紡",
+   "kind": "進み具合",
+   "entry_date": "2026-11-16",
+   "exit_date": "2026-12-14",
+   "shares": 1300,
+   "entry": 90.2,
+   "exit": 68.9,
+   "pnl": -27713,
+   "ret": -0.2364,
+   "why": "第2四半期で今期予想の111%を達成（普通は50%）",
+   "account": "NISA"
+  },
+  {
+   "code": "3963",
+   "name": "シンクロ・フード",
+   "kind": "進み具合",
+   "entry_date": "2026-11-16",
+   "exit_date": "2026-12-14",
+   "shares": 400,
+   "entry": 257.5,
+   "exit": 290.4,
+   "pnl": 13162,
+   "ret": 0.1278,
+   "why": "第2四半期で今期予想の97%を達成（普通は50%）",
+   "account": "NISA"
+  },
+  {
+   "code": "4052",
+   "name": "フィーチャ",
+   "kind": "進み具合",
+   "entry_date": "2026-11-16",
+   "exit_date": "2026-12-14",
+   "shares": 100,
+   "entry": 749.5,
+   "exit": 526.9,
+   "pnl": -22255,
+   "ret": -0.2969,
+   "why": "第1四半期で今期予想の52%を達成（普通は25%）",
+   "account": "NISA"
+  },
+  {
+   "code": "3936",
+   "name": "グローバルウェイ",
+   "kind": "進み具合",
+   "entry_date": "2026-11-16",
+   "exit_date": "2026-12-14",
+   "shares": 1000,
+   "entry": 118.2,
+   "exit": 109.8,
+   "pnl": -8456,
+   "ret": -0.0715,
+   "why": "第2四半期で今期予想の76%を達成（普通は50%）",
+   "account": "NISA"
+  },
+  {
+   "code": "6167",
+   "name": "冨士ダイス",
+   "kind": "進み具合",
+   "entry_date": "2026-11-16",
+   "exit_date": "2026-12-14",
+   "shares": 100,
+   "entry": 1114.2,
+   "exit": 1161.7,
+   "pnl": 4745,
+   "ret": 0.0426,
+   "why": "第2四半期で今期予想の75%を達成（普通は50%）",
+   "account": "NISA"
+  }
+ ],
  "equity": [
   [
    "2026-11-13",
@@ -169,6 +201,10 @@
   [
    "2026-12-11",
    960447
+  ],
+  [
+   "2026-12-14",
+   971276
   ]
  ],
  "log": [
@@ -239,31 +275,17 @@
   "2026-12-10 合図 スリー・ディー・マトリックス(7777) 第2四半期で今期予想の74%を達成（普通は50%） → 翌朝、上げて始まれば買う（20日持つ）",
   "2026-12-10 合図 アイモバイル(6535) 第1四半期で今期予想の51%を達成（普通は25%） → 翌朝、上げて始まれば買う（20日持つ）",
   "2026-12-11 見送り アイモバイル: 朝、上げて始まらなかった（490円 / 前日493円）",
-  "2026-12-11 買い スリー・ディー・マトリックス(7777) 300株 @344円 [NISA]  20日後に売る [第2四半期で今期予想の74%を達成（普通は50%）]"
+  "2026-12-11 買い スリー・ディー・マトリックス(7777) 300株 @344円 [NISA]  20日後に売る [第2四半期で今期予想の74%を達成（普通は50%）]",
+  "2026-12-14 合図 Macbee Planet(7095) 第2四半期で今期予想の75%を達成（普通は50%） → 翌朝、上げて始まれば買う（20日持つ）",
+  "2026-12-14 デイトレ候補 ユカリア(286A) 今期の利益予想を+22%引き上げ（28.6億→35.0億円） → 翌朝の上げ幅が0〜5%なら寄りで買い、大引けで売る",
+  "2026-12-14 合図 山王(3441) 第1四半期で今期予想の96%を達成（普通は25%） → 翌朝、上げて始まれば買う（20日持つ）",
+  "2026-12-14 売り 北紡(3409) 1300株 @69円  損益 -27,713円 [20日持った]",
+  "2026-12-14 売り シンクロ・フード(3963) 400株 @290円  損益 +13,162円 [20日持った]",
+  "2026-12-14 売り フィーチャ(4052) 100株 @527円  損益 -22,255円 [20日持った]",
+  "2026-12-14 売り グローバルウェイ(3936) 1000株 @110円  損益 -8,456円 [20日持った]",
+  "2026-12-14 売り 冨士ダイス(6167) 100株 @1,162円  損益 +4,745円 [20日持った]"
  ],
  "seen": {
-  "20261202": [
-   "https://www.release.tdnet.info/inbs/091220261201589940.zip",
-   "https://www.release.tdnet.info/inbs/091220261202590649.zip"
-  ],
-  "20261203": [
-   "https://www.release.tdnet.info/inbs/081220261203591159.zip",
-   "https://www.release.tdnet.info/inbs/091220261202590752.zip",
-   "https://www.release.tdnet.info/inbs/091220261203591445.zip"
-  ],
-  "20261204": [
-   "https://www.release.tdnet.info/inbs/081220261203591479.zip",
-   "https://www.release.tdnet.info/inbs/081220261203591514.zip",
-   "https://www.release.tdnet.info/inbs/081220261203591584.zip",
-   "https://www.release.tdnet.info/inbs/081220261204591729.zip",
-   "https://www.release.tdnet.info/inbs/081220261204591786.zip",
-   "https://www.release.tdnet.info/inbs/081220261204591905.zip",
-   "https://www.release.tdnet.info/inbs/081220261204591991.zip",
-   "https://www.release.tdnet.info/inbs/091220261202590707.zip",
-   "https://www.release.tdnet.info/inbs/091220261203591500.zip",
-   "https://www.release.tdnet.info/inbs/091220261203591531.zip",
-   "https://www.release.tdnet.info/inbs/091220261204592063.zip"
-  ],
   "20261205": [],
   "20261206": [],
   "20261207": [
@@ -348,19 +370,35 @@
    "https://www.release.tdnet.info/inbs/081220261211595486.zip",
    "https://www.release.tdnet.info/inbs/091220261211595071.zip"
   ],
-  "20261212": []
+  "20261212": [],
+  "20261213": [],
+  "20261214": [
+   "https://www.release.tdnet.info/inbs/081220261126586359.zip",
+   "https://www.release.tdnet.info/inbs/081220261207592787.zip",
+   "https://www.release.tdnet.info/inbs/081220261209593840.zip",
+   "https://www.release.tdnet.info/inbs/081220261209594129.zip",
+   "https://www.release.tdnet.info/inbs/081220261210594872.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595070.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595128.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595324.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595352.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595410.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595673.zip",
+   "https://www.release.tdnet.info/inbs/081220261214595753.zip",
+   "https://www.release.tdnet.info/inbs/081220261214595810.zip",
+   "https://www.release.tdnet.info/inbs/081220261214595874.zip",
+   "https://www.release.tdnet.info/inbs/081220261214595941.zip",
+   "https://www.release.tdnet.info/inbs/081220261214596077.zip",
+   "https://www.release.tdnet.info/inbs/081220261214596124.zip",
+   "https://www.release.tdnet.info/inbs/081220261214596126.zip",
+   "https://www.release.tdnet.info/inbs/081220261214596190.zip",
+   "https://www.release.tdnet.info/inbs/091220261203591484.zip",
+   "https://www.release.tdnet.info/inbs/091220261214595926.zip"
+  ],
+  "20261215": []
  },
- "last_day": "2026-12-11",
+ "last_day": "2026-12-14",
  "day_pending": [
-  {
-   "kind": "予想引き上げ",
-   "val": 0.11250000000000004,
-   "why": "今期の利益予想を+11%引き上げ（40.0億→44.5億円）",
-   "code": "5845",
-   "name": "全保連",
-   "disc": "2026-12-04",
-   "time": "09:50"
-  },
   {
    "kind": "予想引き上げ",
    "val": 0.18518518518518512,
@@ -369,6 +407,15 @@
    "name": "クミアイ化学工業",
    "disc": "2026-12-08",
    "time": "18:00"
+  },
+  {
+   "kind": "予想引き上げ",
+   "val": 0.22206703910614523,
+   "why": "今期の利益予想を+22%引き上げ（28.6億→35.0億円）",
+   "code": "286A",
+   "name": "ユカリア",
+   "disc": "2026-12-14",
+   "time": "16:00"
   }
  ],
  "nisa_used": {
