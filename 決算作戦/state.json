@@ -283,10 +283,11 @@
   "2026-12-14 売り シンクロ・フード(3963) 400株 @290円  損益 +13,162円 [20日持った]",
   "2026-12-14 売り フィーチャ(4052) 100株 @527円  損益 -22,255円 [20日持った]",
   "2026-12-14 売り グローバルウェイ(3936) 1000株 @110円  損益 -8,456円 [20日持った]",
-  "2026-12-14 売り 冨士ダイス(6167) 100株 @1,162円  損益 +4,745円 [20日持った]"
+  "2026-12-14 売り 冨士ダイス(6167) 100株 @1,162円  損益 +4,745円 [20日持った]",
+  "2026-12-15 デイトレ候補 テクノフレックス(3449) 今期の利益予想を+25%引き上げ（60.0億→75.0億円） → 翌朝の上げ幅が0〜5%なら寄りで買い、大引けで売る",
+  "2026-12-15 デイトレ候補 THE WHY HOW DO COMPANY(3823) 今期の利益予想を+34%引き上げ（1.6億→2.2億円） → 翌朝の上げ幅が0〜5%なら寄りで買い、大引けで売る"
  ],
  "seen": {
-  "20261205": [],
   "20261206": [],
   "20261207": [
    "https://www.release.tdnet.info/inbs/081220261204592151.zip",
@@ -398,8 +399,39 @@
    "https://www.release.tdnet.info/inbs/091220261214595926.zip"
   ],
   "20261215": [
-   "https://www.release.tdnet.info/inbs/091220261215597046.zip"
-  ]
+   "https://www.release.tdnet.info/inbs/081220261211594999.zip",
+   "https://www.release.tdnet.info/inbs/081220261211595567.zip",
+   "https://www.release.tdnet.info/inbs/081220261214595822.zip",
+   "https://www.release.tdnet.info/inbs/081220261214595860.zip",
+   "https://www.release.tdnet.info/inbs/081220261214595897.zip",
+   "https://www.release.tdnet.info/inbs/081220261214595916.zip",
+   "https://www.release.tdnet.info/inbs/081220261214596277.zip",
+   "https://www.release.tdnet.info/inbs/081220261214596307.zip",
+   "https://www.release.tdnet.info/inbs/081220261214596337.zip",
+   "https://www.release.tdnet.info/inbs/081220261214596365.zip",
+   "https://www.release.tdnet.info/inbs/081220261214596423.zip",
+   "https://www.release.tdnet.info/inbs/081220261214596433.zip",
+   "https://www.release.tdnet.info/inbs/081220261214596439.zip",
+   "https://www.release.tdnet.info/inbs/081220261214596471.zip",
+   "https://www.release.tdnet.info/inbs/081220261214596508.zip",
+   "https://www.release.tdnet.info/inbs/081220261215596603.zip",
+   "https://www.release.tdnet.info/inbs/081220261215596639.zip",
+   "https://www.release.tdnet.info/inbs/081220261215596670.zip",
+   "https://www.release.tdnet.info/inbs/081220261215596886.zip",
+   "https://www.release.tdnet.info/inbs/081220261215596900.zip",
+   "https://www.release.tdnet.info/inbs/081220261215596901.zip",
+   "https://www.release.tdnet.info/inbs/081220261215596902.zip",
+   "https://www.release.tdnet.info/inbs/081220261215596920.zip",
+   "https://www.release.tdnet.info/inbs/081220261215597060.zip",
+   "https://www.release.tdnet.info/inbs/081220261215597136.zip",
+   "https://www.release.tdnet.info/inbs/091220261209593751.zip",
+   "https://www.release.tdnet.info/inbs/091220261211595594.zip",
+   "https://www.release.tdnet.info/inbs/091220261214595689.zip",
+   "https://www.release.tdnet.info/inbs/091220261214596379.zip",
+   "https://www.release.tdnet.info/inbs/091220261215597046.zip",
+   "https://www.release.tdnet.info/inbs/091220261215597281.zip"
+  ],
+  "20261216": []
  },
  "last_day": "2026-12-14",
  "day_pending": [
@@ -419,6 +451,24 @@
    "code": "286A",
    "name": "ユカリア",
    "disc": "2026-12-14",
+   "time": "16:00"
+  },
+  {
+   "kind": "予想引き上げ",
+   "val": 0.25,
+   "why": "今期の利益予想を+25%引き上げ（60.0億→75.0億円）",
+   "code": "3449",
+   "name": "テクノフレックス",
+   "disc": "2026-12-15",
+   "time": "16:30"
+  },
+  {
+   "kind": "予想引き上げ",
+   "val": 0.33939393939393936,
+   "why": "今期の利益予想を+34%引き上げ（1.6億→2.2億円）",
+   "code": "3823",
+   "name": "THE WHY HOW DO COMPANY",
+   "disc": "2026-12-15",
    "time": "16:00"
   }
  ],
