@@ -294,11 +294,6 @@
   "2026-12-17 デイトレ候補 ダブルスタンダード(3925) 今期の利益予想を+14%引き上げ（18.0億→20.5億円） → 翌朝の上げ幅が0〜5%なら寄りで買い、大引けで売る"
  ],
  "seen": {
-  "20261207": [
-   "https://www.release.tdnet.info/inbs/081220261204592151.zip",
-   "https://www.release.tdnet.info/inbs/081220261207592556.zip",
-   "https://www.release.tdnet.info/inbs/091220261203591595.zip"
-  ],
   "20261208": [
    "https://www.release.tdnet.info/inbs/081220261207592839.zip",
    "https://www.release.tdnet.info/inbs/081220261208592967.zip",
@@ -411,6 +406,7 @@
    "https://www.release.tdnet.info/inbs/081220261214595897.zip",
    "https://www.release.tdnet.info/inbs/081220261214595916.zip",
    "https://www.release.tdnet.info/inbs/081220261214596277.zip",
+   "https://www.release.tdnet.info/inbs/081220261214596302.zip",
    "https://www.release.tdnet.info/inbs/081220261214596307.zip",
    "https://www.release.tdnet.info/inbs/081220261214596337.zip",
    "https://www.release.tdnet.info/inbs/081220261214596365.zip",
@@ -448,7 +444,8 @@
    "https://www.release.tdnet.info/inbs/091220261214596240.zip",
    "https://www.release.tdnet.info/inbs/091220261215596948.zip",
    "https://www.release.tdnet.info/inbs/091220261217598685.zip"
-  ]
+  ],
+  "20261218": []
  },
  "last_day": "2026-12-17",
  "day_pending": [
