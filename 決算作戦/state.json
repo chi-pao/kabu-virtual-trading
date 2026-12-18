@@ -299,16 +299,6 @@
   "2026-12-18 デイトレ候補 コーセル(6905) 今期の利益予想を+50%引き上げ（23.0億→34.5億円） → 翌朝の上げ幅が0〜5%なら寄りで買い、大引けで売る"
  ],
  "seen": {
-  "20261208": [
-   "https://www.release.tdnet.info/inbs/081220261207592839.zip",
-   "https://www.release.tdnet.info/inbs/081220261208592967.zip",
-   "https://www.release.tdnet.info/inbs/081220261208592995.zip",
-   "https://www.release.tdnet.info/inbs/081220261208593104.zip",
-   "https://www.release.tdnet.info/inbs/081220261208593109.zip",
-   "https://www.release.tdnet.info/inbs/081220261208593290.zip",
-   "https://www.release.tdnet.info/inbs/091220261208593255.zip",
-   "https://www.release.tdnet.info/inbs/091220261208593314.zip"
-  ],
   "20261209": [
    "https://www.release.tdnet.info/inbs/081220261208593398.zip",
    "https://www.release.tdnet.info/inbs/081220261209593705.zip",
@@ -456,19 +446,11 @@
    "https://www.release.tdnet.info/inbs/091220261124585163.zip",
    "https://www.release.tdnet.info/inbs/091220261217598106.zip",
    "https://www.release.tdnet.info/inbs/091220261218599144.zip"
-  ]
+  ],
+  "20261219": []
  },
  "last_day": "2026-12-18",
  "day_pending": [
-  {
-   "kind": "予想引き上げ",
-   "val": 0.18518518518518512,
-   "why": "今期の利益予想を+19%引き上げ（27.0億→32.0億円）",
-   "code": "4996",
-   "name": "クミアイ化学工業",
-   "disc": "2026-12-08",
-   "time": "18:00"
-  },
   {
    "kind": "予想引き上げ",
    "val": 0.22206703910614523,
