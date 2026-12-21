@@ -19,7 +19,7 @@
    "shares": 300,
    "buy": 343.686,
    "entry_date": "2026-12-11",
-   "days": 6,
+   "days": 7,
    "hold": 20,
    "kind": "進み具合",
    "why": "第2四半期で今期予想の74%を達成（普通は50%）",
@@ -31,11 +31,11 @@
    "shares": 100,
    "buy": 1840.674,
    "entry_date": "2026-12-15",
-   "days": 4,
+   "days": 5,
    "hold": 20,
    "kind": "進み具合",
    "why": "第1四半期で今期予想の96%を達成（普通は25%）",
-   "last": 1790.0,
+   "last": 1791.0,
    "account": "NISA"
   }
  },
@@ -212,6 +212,10 @@
   [
    "2026-12-18",
    961709
+  ],
+  [
+   "2026-12-21",
+   961809
   ]
  ],
  "log": [
@@ -296,76 +300,10 @@
   "2026-12-15 買い 山王(3441) 100株 @1,841円 [NISA]  20日後に売る [第1四半期で今期予想の96%を達成（普通は25%）]",
   "2026-12-15 見送り Macbee Planet: 朝、上げて始まらなかった（870円 / 前日927円）",
   "2026-12-17 デイトレ候補 ダブルスタンダード(3925) 今期の利益予想を+14%引き上げ（18.0億→20.5億円） → 翌朝の上げ幅が0〜5%なら寄りで買い、大引けで売る",
-  "2026-12-18 デイトレ候補 コーセル(6905) 今期の利益予想を+50%引き上げ（23.0億→34.5億円） → 翌朝の上げ幅が0〜5%なら寄りで買い、大引けで売る"
+  "2026-12-18 デイトレ候補 コーセル(6905) 今期の利益予想を+50%引き上げ（23.0億→34.5億円） → 翌朝の上げ幅が0〜5%なら寄りで買い、大引けで売る",
+  "2026-12-21 デイトレ候補 象印マホービン(7965) 今期の利益予想を+19%引き上げ（66.0億→78.5億円） → 翌朝の上げ幅が0〜5%なら寄りで買い、大引けで売る"
  ],
  "seen": {
-  "20261209": [
-   "https://www.release.tdnet.info/inbs/081220261208593398.zip",
-   "https://www.release.tdnet.info/inbs/081220261209593705.zip",
-   "https://www.release.tdnet.info/inbs/081220261209593770.zip",
-   "https://www.release.tdnet.info/inbs/081220261209593798.zip"
-  ],
-  "20261210": [
-   "https://www.release.tdnet.info/inbs/081220261126586774.zip",
-   "https://www.release.tdnet.info/inbs/081220261204592207.zip",
-   "https://www.release.tdnet.info/inbs/081220261207592571.zip",
-   "https://www.release.tdnet.info/inbs/081220261209593598.zip",
-   "https://www.release.tdnet.info/inbs/081220261209593611.zip",
-   "https://www.release.tdnet.info/inbs/081220261209593731.zip",
-   "https://www.release.tdnet.info/inbs/081220261209593928.zip",
-   "https://www.release.tdnet.info/inbs/081220261209593939.zip",
-   "https://www.release.tdnet.info/inbs/081220261209593972.zip",
-   "https://www.release.tdnet.info/inbs/081220261209594041.zip",
-   "https://www.release.tdnet.info/inbs/081220261209594043.zip",
-   "https://www.release.tdnet.info/inbs/081220261209594055.zip",
-   "https://www.release.tdnet.info/inbs/081220261209594056.zip",
-   "https://www.release.tdnet.info/inbs/081220261209594079.zip",
-   "https://www.release.tdnet.info/inbs/081220261209594109.zip",
-   "https://www.release.tdnet.info/inbs/081220261209594112.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594211.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594220.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594275.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594329.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594356.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594421.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594444.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594446.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594589.zip",
-   "https://www.release.tdnet.info/inbs/091220261203591285.zip",
-   "https://www.release.tdnet.info/inbs/091220261210594328.zip",
-   "https://www.release.tdnet.info/inbs/091220261210594368.zip",
-   "https://www.release.tdnet.info/inbs/091220261210594410.zip"
-  ],
-  "20261211": [
-   "https://www.release.tdnet.info/inbs/081220261210594240.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594323.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594395.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594453.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594538.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594554.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594745.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594812.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594884.zip",
-   "https://www.release.tdnet.info/inbs/081220261211594903.zip",
-   "https://www.release.tdnet.info/inbs/081220261211594974.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595012.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595017.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595032.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595072.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595097.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595102.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595125.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595135.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595172.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595190.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595195.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595247.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595349.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595478.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595484.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595486.zip",
-   "https://www.release.tdnet.info/inbs/091220261211595071.zip"
-  ],
   "20261212": [],
   "20261213": [],
   "20261214": [
@@ -447,9 +385,15 @@
    "https://www.release.tdnet.info/inbs/091220261217598106.zip",
    "https://www.release.tdnet.info/inbs/091220261218599144.zip"
   ],
-  "20261219": []
+  "20261219": [],
+  "20261220": [],
+  "20261221": [
+   "https://www.release.tdnet.info/inbs/091220261217598740.zip",
+   "https://www.release.tdnet.info/inbs/091220261221599853.zip"
+  ],
+  "20261222": []
  },
- "last_day": "2026-12-18",
+ "last_day": "2026-12-21",
  "day_pending": [
   {
    "kind": "予想引き上げ",
@@ -495,6 +439,15 @@
    "name": "コーセル",
    "disc": "2026-12-18",
    "time": "11:30"
+  },
+  {
+   "kind": "予想引き上げ",
+   "val": 0.1886363636363637,
+   "why": "今期の利益予想を+19%引き上げ（66.0億→78.5億円）",
+   "code": "7965",
+   "name": "象印マホービン",
+   "disc": "2026-12-21",
+   "time": "15:30"
   }
  ],
  "nisa_used": {
