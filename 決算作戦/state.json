@@ -319,31 +319,6 @@
   "2026-12-23 デイトレ候補 エスコン(8892) 今期の利益予想を+36%引き上げ（265.0億→360.0億円） → 翌朝の上げ幅が0〜5%なら寄りで買い、大引けで売る"
  ],
  "seen": {
-  "20261214": [
-   "https://www.release.tdnet.info/inbs/081220261126586359.zip",
-   "https://www.release.tdnet.info/inbs/081220261207592787.zip",
-   "https://www.release.tdnet.info/inbs/081220261209593840.zip",
-   "https://www.release.tdnet.info/inbs/081220261209594129.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594479.zip",
-   "https://www.release.tdnet.info/inbs/081220261210594872.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595070.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595128.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595324.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595352.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595410.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595673.zip",
-   "https://www.release.tdnet.info/inbs/081220261212595628.zip",
-   "https://www.release.tdnet.info/inbs/081220261214595753.zip",
-   "https://www.release.tdnet.info/inbs/081220261214595810.zip",
-   "https://www.release.tdnet.info/inbs/081220261214595874.zip",
-   "https://www.release.tdnet.info/inbs/081220261214595941.zip",
-   "https://www.release.tdnet.info/inbs/081220261214596077.zip",
-   "https://www.release.tdnet.info/inbs/081220261214596124.zip",
-   "https://www.release.tdnet.info/inbs/081220261214596126.zip",
-   "https://www.release.tdnet.info/inbs/081220261214596190.zip",
-   "https://www.release.tdnet.info/inbs/091220261203591484.zip",
-   "https://www.release.tdnet.info/inbs/091220261214595926.zip"
-  ],
   "20261215": [
    "https://www.release.tdnet.info/inbs/081220261211594999.zip",
    "https://www.release.tdnet.info/inbs/081220261211595567.zip",
@@ -425,19 +400,11 @@
    "https://www.release.tdnet.info/inbs/081220261224502669.zip",
    "https://www.release.tdnet.info/inbs/081220261224502674.zip",
    "https://www.release.tdnet.info/inbs/091220261223501845.zip"
-  ]
+  ],
+  "20261225": []
  },
  "last_day": "2026-12-24",
  "day_pending": [
-  {
-   "kind": "予想引き上げ",
-   "val": 0.22206703910614523,
-   "why": "今期の利益予想を+22%引き上げ（28.6億→35.0億円）",
-   "code": "286A",
-   "name": "ユカリア",
-   "disc": "2026-12-14",
-   "time": "16:00"
-  },
   {
    "kind": "予想引き上げ",
    "val": 0.25,
