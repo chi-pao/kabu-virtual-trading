@@ -19,11 +19,11 @@
    "shares": 300,
    "buy": 343.686,
    "entry_date": "2026-12-11",
-   "days": 9,
+   "days": 10,
    "hold": 20,
    "kind": "進み具合",
    "why": "第2四半期で今期予想の74%を達成（普通は50%）",
-   "last": 351.0,
+   "last": 348.0,
    "account": "NISA"
   },
   "3441": {
@@ -31,11 +31,11 @@
    "shares": 100,
    "buy": 1840.674,
    "entry_date": "2026-12-15",
-   "days": 7,
+   "days": 8,
    "hold": 20,
    "kind": "進み具合",
    "why": "第1四半期で今期予想の96%を達成（普通は25%）",
-   "last": 1836.0,
+   "last": 1867.0,
    "account": "NISA"
   }
  },
@@ -224,6 +224,10 @@
   [
    "2026-12-23",
    961209
+  ],
+  [
+   "2026-12-24",
+   963409
   ]
  ],
  "log": [
@@ -415,9 +419,15 @@
    "https://www.release.tdnet.info/inbs/091220261223501263.zip",
    "https://www.release.tdnet.info/inbs/091220261223501309.zip"
   ],
-  "20261224": []
+  "20261224": [
+   "https://www.release.tdnet.info/inbs/081220261223501524.zip",
+   "https://www.release.tdnet.info/inbs/081220261223501820.zip",
+   "https://www.release.tdnet.info/inbs/081220261224502669.zip",
+   "https://www.release.tdnet.info/inbs/081220261224502674.zip",
+   "https://www.release.tdnet.info/inbs/091220261223501845.zip"
+  ]
  },
- "last_day": "2026-12-23",
+ "last_day": "2026-12-24",
  "day_pending": [
   {
    "kind": "予想引き上げ",
