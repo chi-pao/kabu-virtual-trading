@@ -338,40 +338,6 @@
   "2026-12-25 合図 あさひ(3333) 第3四半期で今期予想の159%を達成（普通は75%） → 翌朝、上げて始まれば買う（20日持つ）"
  ],
  "seen": {
-  "20261215": [
-   "https://www.release.tdnet.info/inbs/081220261211594999.zip",
-   "https://www.release.tdnet.info/inbs/081220261211595567.zip",
-   "https://www.release.tdnet.info/inbs/081220261214595822.zip",
-   "https://www.release.tdnet.info/inbs/081220261214595860.zip",
-   "https://www.release.tdnet.info/inbs/081220261214595897.zip",
-   "https://www.release.tdnet.info/inbs/081220261214595916.zip",
-   "https://www.release.tdnet.info/inbs/081220261214596277.zip",
-   "https://www.release.tdnet.info/inbs/081220261214596302.zip",
-   "https://www.release.tdnet.info/inbs/081220261214596307.zip",
-   "https://www.release.tdnet.info/inbs/081220261214596337.zip",
-   "https://www.release.tdnet.info/inbs/081220261214596365.zip",
-   "https://www.release.tdnet.info/inbs/081220261214596423.zip",
-   "https://www.release.tdnet.info/inbs/081220261214596433.zip",
-   "https://www.release.tdnet.info/inbs/081220261214596439.zip",
-   "https://www.release.tdnet.info/inbs/081220261214596471.zip",
-   "https://www.release.tdnet.info/inbs/081220261214596508.zip",
-   "https://www.release.tdnet.info/inbs/081220261215596603.zip",
-   "https://www.release.tdnet.info/inbs/081220261215596639.zip",
-   "https://www.release.tdnet.info/inbs/081220261215596670.zip",
-   "https://www.release.tdnet.info/inbs/081220261215596886.zip",
-   "https://www.release.tdnet.info/inbs/081220261215596900.zip",
-   "https://www.release.tdnet.info/inbs/081220261215596901.zip",
-   "https://www.release.tdnet.info/inbs/081220261215596902.zip",
-   "https://www.release.tdnet.info/inbs/081220261215596920.zip",
-   "https://www.release.tdnet.info/inbs/081220261215597060.zip",
-   "https://www.release.tdnet.info/inbs/081220261215597136.zip",
-   "https://www.release.tdnet.info/inbs/091220261209593751.zip",
-   "https://www.release.tdnet.info/inbs/091220261211595594.zip",
-   "https://www.release.tdnet.info/inbs/091220261214595689.zip",
-   "https://www.release.tdnet.info/inbs/091220261214596379.zip",
-   "https://www.release.tdnet.info/inbs/091220261215597046.zip",
-   "https://www.release.tdnet.info/inbs/091220261215597281.zip"
-  ],
   "20261216": [
    "https://www.release.tdnet.info/inbs/081220261216597740.zip",
    "https://www.release.tdnet.info/inbs/081220261216597748.zip",
@@ -406,6 +372,7 @@
    "https://www.release.tdnet.info/inbs/091220261222500955.zip"
   ],
   "20261223": [
+   "https://www.release.tdnet.info/inbs/081220261217598693.zip",
    "https://www.release.tdnet.info/inbs/081220261222501082.zip",
    "https://www.release.tdnet.info/inbs/091220261216597778.zip",
    "https://www.release.tdnet.info/inbs/091220261221500087.zip",
@@ -440,28 +407,11 @@
    "https://www.release.tdnet.info/inbs/091220261224503155.zip",
    "https://www.release.tdnet.info/inbs/091220261225503238.zip",
    "https://www.release.tdnet.info/inbs/091220261225503751.zip"
-  ]
+  ],
+  "20261226": []
  },
  "last_day": "2026-12-25",
  "day_pending": [
-  {
-   "kind": "予想引き上げ",
-   "val": 0.25,
-   "why": "今期の利益予想を+25%引き上げ（60.0億→75.0億円）",
-   "code": "3449",
-   "name": "テクノフレックス",
-   "disc": "2026-12-15",
-   "time": "16:30"
-  },
-  {
-   "kind": "予想引き上げ",
-   "val": 0.33939393939393936,
-   "why": "今期の利益予想を+34%引き上げ（1.6億→2.2億円）",
-   "code": "3823",
-   "name": "THE WHY HOW DO COMPANY",
-   "disc": "2026-12-15",
-   "time": "16:00"
-  },
   {
    "kind": "予想引き上げ",
    "val": 0.13888888888888884,
